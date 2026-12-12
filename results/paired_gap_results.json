@@ -1,0 +1,19 @@
+{
+  "n_spans": 6002,
+  "n_dialogues": 478,
+  "n_boot": 2000,
+  "lat_5_ms": {
+    "timer_point": 1100.0,
+    "detector_point": 737.67,
+    "diff_point": 362.33,
+    "paired_ci95_lo": 301.84,
+    "paired_ci95_hi": 487.2
+  },
+  "lat_10_ms": {
+    "timer_point": 900.0,
+    "detector_point": 438.5,
+    "diff_point": 461.5,
+    "paired_ci95_lo": 361.18,
+    "paired_ci95_hi": 511.06
+  }
+}

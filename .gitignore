@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+data/
+cache/
+checkpoints/
+*.wav
+*.mp3
+*.mp4
+*.npy
+*.parquet
+*.pt
+*.ckpt

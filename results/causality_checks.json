@@ -1,0 +1,11 @@
+{
+ "P1_shuffled_labels_auroc": 0.49029720549637174,
+ "P2_acoustic+timing GBM_fine": 0.7726989732901035,
+ "P2_acoustic+timing GBM_coarse": 0.7707486104678092,
+ "P2_featfusion_fine": 0.8329592210900109,
+ "P2_featfusion_coarse": 0.8282517948124133,
+ "P3_with_true_pause_length_auroc": 0.9919193878338737,
+ "P4_mean_logit_auroc": 0.8358562992125984,
+ "P4_fitted_stack_auroc": 0.8350125443878339,
+ "P5_visibility_check_exit_code": 0.0
+}
